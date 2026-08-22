@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MISHAL ZAHRA — Pakistani Couture</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+body{background:#111;color:#f5f1e8;font-family:Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:0;left:0;width:100%;z-index:10;padding:24px 5vw;display:flex;justify-content:space-between;mix-blend-mode:difference}
+.logo{font-size:22px;letter-spacing:5px;font-weight:700}
+.nav-links{display:flex;gap:30px;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+.hero{height:100vh;min-height:680px;display:flex;align-items:flex-end;padding:7vw;position:relative;overflow:hidden;background:linear-gradient(to top,rgba(0,0,0,.8),rgba(0,0,0,.15)),url("https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=1800&q=90") center/cover}
+.hero-content{position:relative;z-index:2}
+.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;margin-bottom:20px}
+h1{font-size:clamp(70px,12vw,180px);line-height:.82;font-weight:500;letter-spacing:-7px}
+.hero-bottom{display:flex;gap:40px;align-items:center;margin-top:35px}
+.hero-description{max-width:360px;font-size:14px;line-height:1.6;color:#c9c4b9}
+.button{border:1px solid #f5f1e8;padding:16px 28px;font-size:11px;letter-spacing:2px;text-transform:uppercase;transition:.3s}
+.button:hover{background:#f5f1e8;color:#111}
+.section{padding:140px 5vw}
+.section-title{display:flex;justify-content:space-between;align-items:end;margin-bottom:70px}
+.section-title h2{font-size:clamp(45px,7vw,100px);font-weight:400;line-height:.85;letter-spacing:-4px}
+.section-title span{font-size:11px;letter-spacing:3px;color:#999}
+.collection{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
+.product{overflow:hidden}
+.product:nth-child(even){margin-top:160px}
+.product-image{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.product-info{padding:20px 0 50px;display:flex;justify-content:space-between;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+.story{min-height:80vh;display:grid;grid-template-columns:1fr 1fr;gap:10vw;align-items:center}
+.story h2{font-size:clamp(50px,8vw,110px);line-height:.9;font-weight:400;letter-spacing:-5px}
+.story-text{max-width:480px;line-height:1.9;color:#bdb8ae;font-size:15px}
+footer{padding:100px 5vw 40px;border-top:1px solid #333}
+footer h2{font-size:clamp(60px,12vw,180px);font-weight:400;line-height:.85;letter-spacing:-8px}
+.footer-bottom{margin-top:100px;display:flex;justify-content:space-between;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#888}
+@media(max-width:700px){
+.nav-links{display:none}.hero{padding:8vw;min-height:650px}h1{letter-spacing:-4px}
+.hero-bottom{flex-direction:column;align-items:flex-start}.collection{grid-template-columns:1fr}
+.product:nth-child(even){margin-top:0}.story{grid-template-columns:1fr;gap:50px}.section{padding:90px 7vw}
+}
+</style>
+</head>
+<body>
+<nav><div class="logo">MISHAL ZAHRA</div><div class="nav-links"><a href="#collection">Collection</a><a href="#story">Our Story</a><a href="#contact">Contact</a></div></nav>
+
+<main id="smooth">
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">Pakistani Couture — 2026</div>
+<h1>DRESS<br>YOUR<br>STORY.</h1>
+<div class="hero-bottom">
+<p class="hero-description">Contemporary Pakistani fashion crafted with timeless silhouettes, traditional detail and modern confidence.</p>
+<a class="button" href="#collection">Explore Collection</a>
+</div>
+</div>
+</section>
+
+<section class="section" id="collection">
+<div class="section-title"><h2>THE<br>COLLECTION</h2><span>01 — 04</span></div>
+<div class="collection">
+<article class="product"><img class="product-image" src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=1200&q=85"><div class="product-info"><span>MISHAL ZAHRA — I</span><span>PKR 24,900</span></div></article>
+<article class="product"><img class="product-image" src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=85"><div class="product-info"><span>MISHAL ZAHRA — II</span><span>PKR 29,500</span></div></article>
+<article class="product"><img class="product-image" src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=1200&q=85"><div class="product-info"><span>MISHAL ZAHRA — III</span><span>PKR 32,900</span></div></article>
+<article class="product"><img class="product-image" src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=1200&q=85"><div class="product-info"><span>MISHAL ZAHRA — IV</span><span>PKR 36,500</span></div></article>
+</div>
+</section>
+
+<section class="section" id="story">
+<div class="story"><h2>ROOTED<br>IN<br>CULTURE.</h2><div class="story-text"><p>MISHAL ZAHRA brings together the heritage of Pakistani craftsmanship and the simplicity of contemporary fashion.</p><br><p>Every silhouette is designed to feel effortless, refined and unmistakably yours.</p></div></div>
+</section>
+
+<footer id="contact">
+<div class="eyebrow">Discover MISHAL ZAHRA</div><h2>WEAR<br>MISHAL ZAHRA.</h2>
+<div class="footer-bottom"><span>© 2026 MISHAL ZAHRA</span><span>Instagram</span><span>Contact</span></div>
+</footer>
+</main>
+
+<script>
+const page=document.querySelector("#smooth");
+let targetScroll=scrollY,currentScroll=scrollY,previousScroll=scrollY,currentSkew=0,targetSkew=0;
+const lerp=(a,b,t)=>a+(b-a)*t;
+function animate(){
+ targetScroll=scrollY;
+ currentScroll=lerp(currentScroll,targetScroll,.085);
+ const velocity=currentScroll-previousScroll;
+ previousScroll=currentScroll;
+ targetSkew=Math.max(-3,Math.min(3,velocity*-.35));
+ currentSkew=lerp(currentSkew,targetSkew,.12);
+ if(Math.abs(velocity)<.01) currentSkew=lerp(currentSkew,0,.08);
+ page.style.transform=`translate3d(0,${-currentScroll*.035}px,0) skewY(${currentSkew}deg)`;
+ requestAnimationFrame(animate);
+}
+animate();
+</script>
+</body>
+</html>
